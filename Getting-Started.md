@@ -1,10 +1,9 @@
 # Install
 To install CAINode, you can just simply do
 ```
-npm install cainode
+npm install -g cainode
 ```
 # Example code
-
 ```js
 const CAINode = require("cainode");
 const client = new CAINode();
