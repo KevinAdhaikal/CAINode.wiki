@@ -3,7 +3,6 @@ To install CAINode, you can just simply do
 ```
 npm install cainode
 ```
-
 # Example code
 
 ```js
