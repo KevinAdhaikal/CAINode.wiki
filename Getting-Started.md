@@ -5,8 +5,12 @@ To install CAINode, you can simply do
 npm install -g cainode
 ```
 - Using Deno
-```
+```ts
 import CAINode from "npm:cainode@latest";
+```
+- Using Bun.JS
+```
+bun install cainode
 ```
 # Example code
 - CommonJS
