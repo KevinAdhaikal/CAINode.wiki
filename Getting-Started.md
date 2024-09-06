@@ -1,7 +1,12 @@
 # Install
-To install CAINode, you can just simply do
+To install CAINode, you can simply do
+- using NPM (Node Package Manager)
 ```
 npm install -g cainode
+```
+- Using Deno
+```
+import CAINode from "npm:cainode@latest";
 ```
 # Example code
 - CommonJS
