@@ -15,12 +15,21 @@ bun install cainode
 # Example code
 - CommonJS
 ```js
-const CAINode = require("cainode");
-const client = new CAINode();
-
 (async function() {
-    await client.login("Your token")
-    console.log("Logged in!")
+    const client = new (await import("cainode")).CAINode();
+    await client.login("Your token");
+    console.log("Logged in!");
     await client.logout();
 })()
+```
+- TypeScript/ESM
+```ts
+import {CAINode} from "cainode"
+// import {CAINode} from "npm:cainode@latest"; for Deno
+
+const client = new CAINode();
+
+await client.login("Your token");
+console.log("Logged in!");
+await client.logout();
 ```
